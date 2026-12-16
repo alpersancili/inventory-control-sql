@@ -2,6 +2,8 @@
 
 A small SQLite stock database that protects its own data and answers everyday stock questions. Built by Alper Sancılı with [Claude Code](https://claude.com/claude-code).
 
+![Revenue by product with ABC classes](preview.png)
+
 **Data:** 12 invented products over 180 days, made by `generate_data.py`.
 
 - **Rules in the database:** triggers refuse a sale larger than the stock, and lock the movement history against edits.
